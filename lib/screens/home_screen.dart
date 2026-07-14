@@ -478,31 +478,31 @@ class _HomeScreenState extends State<HomeScreen> {
               ],
 
               /// FEATURE CARDS
-              Row(
-                children: [
-                  buildFeatureCard(
-                    title: 'Cepat',
-                    subtitle: '< 3 detik',
-                    color: const Color(0xff2E7D32),
-                  ),
+              // Row(
+              //   children: [
+              //     buildFeatureCard(
+              //       title: 'Cepat',
+              //       subtitle: '< 3 detik',
+              //       color: const Color(0xff2E7D32),
+              //     ),
 
-                  const SizedBox(width: 8),
+              //     const SizedBox(width: 8),
 
-                  buildFeatureCard(
-                    title: 'Akurat',
-                    subtitle: '> 90%',
-                    color: const Color(0xffD97706),
-                  ),
+              //     buildFeatureCard(
+              //       title: 'Akurat',
+              //       subtitle: '> 90%',
+              //       color: const Color(0xffD97706),
+              //     ),
 
-                  const SizedBox(width: 8),
+              //     const SizedBox(width: 8),
 
-                  buildFeatureCard(
-                    title: 'Simpan',
-                    subtitle: 'Riwayat',
-                    color: const Color(0xff5D4037),
-                  ),
-                ],
-              ),
+              //     buildFeatureCard(
+              //       title: 'Simpan',
+              //       subtitle: 'Riwayat',
+              //       color: const Color(0xff5D4037),
+              //     ),
+              //   ],
+              // ),
             ],
           ),
         ),
